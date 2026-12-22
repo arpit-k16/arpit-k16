@@ -70,6 +70,13 @@ me = ArpitKumar()
 
 <p align="center"><img src="./assets/achievements.svg" width="98%" alt="Achievements: Amazon ML Summer School 2026, India Innovates 2026 finalist, CodeSlayer 2k25 track winner, ICAIN-2025 paper, Stellar Analytics Hackathon finalist, KnowledgeQuarry finalist, HackerRank SQL Gold & Python Silver"/></p>
 
+### Open source contributions
+
+| Project | Contribution | Status |
+| --- | --- | --- |
+| [date-fns #4686](https://github.com/date-fns/date-fns/pull/4686) | Fixed a Galician date parser bug that turned noon into midnight. Added tests for both times. | Open |
+| [Smart Attendance #142](https://github.com/nem-web/smart-attendance/pull/142) | Improved configuration, logging and health checks for the Python backend and ML service. | Merged |
+
 <img src="./assets/sec-stats.svg" width="100%" alt="> ./github_stats.sh --live"/>
 
 <div align="center">
